@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Customer Support & Virtual Assistant | Olebogeng Motshwane</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+body { margin:0; font-family:'Poppins',sans-serif; background:#fff; color:#111; line-height:1.6; }
+header { background:linear-gradient(135deg,#5b21b6,#1e1e1e); color:white; padding:80px 20px; text-align:center; }
+header h1 { font-size:2.6rem; margin-bottom:10px; }
+header p { font-size:1.1rem; max-width:700px; margin:auto; }
+section { max-width:1000px; margin:60px auto; padding:0 20px; }
+h2 { margin-bottom:20px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:25px; }
+.card { background:#fff; padding:25px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.08); }
+.card img { width:100%; border-radius:10px; margin-bottom:15px; }
+.badge { display:inline-block; background:#7c3aed; color:white; padding:6px 14px; border-radius:20px; font-size:0.8rem; margin-bottom:10px; }
+.mock { background:#f4f0ff; border-left:4px solid #7c3aed; padding:15px; border-radius:6px; font-size:0.9rem; }
+form { max-width:500px; margin:30px auto; background:#f4f0ff; padding:25px; border-radius:12px; box-shadow:0 8px 20px rgba(0,0,0,0.1); }
+input,textarea { width:100%; padding:14px; margin-bottom:15px; border-radius:8px; border:1px solid #ccc; font-family:'Poppins',sans-serif; }
+button { background:#7c3aed; color:white; border:none; padding:15px; width:100%; border-radius:8px; font-weight:600; cursor:pointer; }
+button:hover { background:#5b21b6; }
+.thankyou-message { display:none; text-align:center; margin-top:20px; font-weight:600; color:#1e1e1e; }
+.cta { background:#1e1e1e; color:white; text-align:center; padding:70px 20px; }
+.cta a { background:#7c3aed; color:white; padding:15px 28px; border-radius:8px; text-decoration:none; font-weight:600; margin:10px; display:inline-block; }
+footer { text-align:center; padding:30px; font-size:0.85rem; color:#666; }
+a { color:#7c3aed; text-decoration:none; }
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+<h1>Customer Support & Virtual Assistant</h1>
+<p>Helping businesses deliver excellent customer experiences using tools like Zendesk, Salesforce, and professional remote support.</p>
+</header>
+
+<!-- ABOUT -->
+<section>
+<h2>About Me</h2>
+<p>Hi, I’m <strong>Olebogeng Motshwane</strong>, a Customer Support Specialist and Virtual Assistant. I help businesses manage customer communication, support tickets, and administrative workflows efficiently using top platforms like Zendesk and Salesforce.</p>
+</section>
+
+<!-- SERVICES -->
+<section>
+<h2>Services</h2>
+<div class="grid">
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/3011/3011270.png" alt="Customer Support Icon">
+    <h3>Customer Support</h3>
+    <ul>
+      <li>Email & chat support using Zendesk & Salesforce</li>
+      <li>Order issues, refunds & follow-ups</li>
+      <li>Ticket prioritization and escalation</li>
+      <li>CRM updates and reporting</li>
+    </ul>
+  </div>
+  <div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/2910/2910762.png" alt="Virtual Assistant Icon">
+    <h3>Virtual Assistant</h3>
+    <ul>
+      <li>Inbox & calendar management</li>
+      <li>Admin & task coordination</li>
+      <li>Data entry & research</li>
+      <li>Documentation & reporting</li>
+    </ul>
+  </div>
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section>
+<h2>Portfolio / Work Samples</h2>
+<div class="grid">
+  <div class="card">
+    <span class="badge">Email Support</span>
+    <div class="mock">
+      <strong>Subject:</strong> Replacement Order Confirmed<br><br>
+      Hi Sarah,<br>
+      Your replacement has been processed and will ship within 24 hours.<br><br>
+      <strong>System:</strong> Zendesk<br>
+      <strong>Status:</strong> Resolved<br>
+      <strong>Tags:</strong> damaged-item, replacement<br><br>
+      Kind regards,<br>
+      Olebogeng
+    </div>
+  </div>
+  <div class="card">
+    <span class="badge">Ticket System</span>
+    <div class="mock">
+      <strong>Ticket #45821</strong><br>
+      Priority: High<br>
+      Platform: Salesforce Service Cloud<br>
+      Customer Issue: Payment not reflecting<br>
+      Actions Taken:<br>
+      ✔ Investigated transaction<br>
+      ✔ Issued refund<br>
+      ✔ Updated CRM<br>
+      ✔ Follow-up email sent<br>
+      Status: Closed
+    </div>
+  </div>
+  <div class="card">
+    <span class="badge">Admin Workflow</span>
+    <div class="mock">
+      <strong>Daily Admin Checklist</strong><br>
+      ✔ Inbox sorted<br>
+      ✔ Calendar updated<br>
+      ✔ Customer follow-ups sent<br>
+      ✔ CRM notes logged<br>
+      ✔ End-of-day summary completed
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section>
+<h2>Contact Me</h2>
+<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+  <input type="hidden" name="form-name" value="contact">
+  <p style="display:none;"><input name="bot-field"></p>
+
+  <input type="text" name="name" placeholder="Your Name" required>
+  <input type="email" name="email" placeholder="Your Email" required>
+  <textarea name="message" rows="5" placeholder="How can I help you?" required></textarea>
+
+  <button type="submit">Send Message</button>
+  <p class="thankyou-message">Thank you! Your message has been received. I will get back to you shortly.</p>
+</form>
+</section>
+
+<!-- CTA -->
+<div class="cta">
+<h2>Let’s Work Together</h2>
+<a href="mailto:olebogengmotsh3@gmail.com">Email Me</a>
+<a href="https://linkedin.com" target="_blank">LinkedIn</a>
+</div>
+
+<!-- FOOTER -->
+<footer>
+© 2026 Olebogeng Motshwane | Customer Support & Virtual Assistant
+</footer>
+
+<script>
+const form = document.querySelector('form[name="contact"]');
+const thankYouMessage = document.querySelector('.thankyou-message');
+
+form.addEventListener('submit', (e) => {
+  // Show inline thank you message
+  thankYouMessage.style.display = 'block';
+  // Reset form fields
+  form.reset();
+});
+</script>
+
+</body>
+</html>
